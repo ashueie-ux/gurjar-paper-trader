@@ -1,0 +1,5 @@
+{"note": "India time. Only used by the dashboard to show the next run. The schedules themselves are cloud scheduled tasks.",
+ "watch": {"days": [1, 2, 3, 4, 5], "times": ["09:52", "12:31", "14:52"]},
+ "evening": {"days": [1, 2, 3, 4, 5], "times": ["19:41"]},
+ "audit": {"days": [6], "times": ["11:33"]},
+ "improve": {"days": [0], "times": ["11:47"]}}

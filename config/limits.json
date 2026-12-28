@@ -1,0 +1,9 @@
+{
+  "daily_move_alarm": 0.12,
+  "warn_drawdown": 0.15,
+  "warn_stock": 0.25,
+  "warn_sector": 0.40,
+  "paper_gate": {"sessions": 126, "trades": 30, "return_p5": -0.0765, "return_p95": 0.4799, "fall_p95": 0.1397},
+  "challengers": {"max": 2, "days_between": 28},
+  "new_agents": {"incidents": 3, "max": 3, "days_between": 28, "review_days": 90}
+}

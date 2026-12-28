@@ -1,0 +1,65 @@
+{
+ "last": "2026-12-28",
+ "books": {
+  "V3": {
+   "id": "V3",
+   "capital": 1000000,
+   "cash": 1000000,
+   "equity": 1000000,
+   "peak": 1000000,
+   "max_drawdown": 0.0,
+   "start_after": "2026-12-28",
+   "positions": {},
+   "rules": {
+    "look": 120,
+    "width": 0.2,
+    "near": 0.05,
+    "volume": 2.0,
+    "calm": 0.035,
+    "rank": 63,
+    "stop_atr": 4.0,
+    "stop_cap": 0.2,
+    "exit": "sma_200",
+    "exit_after_half": null,
+    "target_r": 0,
+    "half": 0,
+    "trail": 0.3,
+    "slots": 10,
+    "size": 0.1,
+    "risk": 0,
+    "breadth": 0.5,
+    "index_gate": 200
+   }
+  },
+  "V1": {
+   "id": "V1",
+   "capital": 1000000,
+   "cash": 1000000,
+   "equity": 1000000,
+   "peak": 1000000,
+   "max_drawdown": 0.0,
+   "start_after": "2026-12-28",
+   "positions": {},
+   "rules": {
+    "look": 60,
+    "width": 0.1,
+    "near": 0.05,
+    "volume": 1.5,
+    "calm": 0,
+    "rank": 126,
+    "stop_atr": 2.0,
+    "stop_cap": 0.1,
+    "exit": "ema_50",
+    "exit_after_half": "ema_21",
+    "target_r": 2,
+    "half": 0.5,
+    "trail": 0,
+    "slots": 10,
+    "size": 0.2,
+    "risk": 0.01,
+    "breadth": 0,
+    "index_gate": 0
+   }
+  }
+ }
+}

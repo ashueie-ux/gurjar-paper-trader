@@ -1,0 +1,6 @@
+{
+ "V3": {"look": 120, "width": 0.20, "near": 0.05, "volume": 2.0, "calm": 0.035, "rank": 63, "stop_atr": 4.0, "stop_cap": 0.20, "exit": "sma_200", "exit_after_half": null,
+        "target_r": 0, "half": 0, "trail": 0.30, "slots": 10, "size": 0.10, "risk": 0, "breadth": 0.50, "index_gate": 200},
+ "V1": {"look": 60, "width": 0.10, "near": 0.05, "volume": 1.5, "calm": 0, "rank": 126, "stop_atr": 2.0, "stop_cap": 0.10, "exit": "ema_50", "exit_after_half": "ema_21",
+        "target_r": 2, "half": 0.5, "trail": 0, "slots": 10, "size": 0.20, "risk": 0.01, "breadth": 0, "index_gate": 0}
+}

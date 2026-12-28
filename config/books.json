@@ -1,0 +1,12 @@
+{
+  "capital": 1000000,
+  "start_after": "2026-12-28",
+  "history_from": "2023-07-03",
+  "default": "V3",
+  "books": [
+    {"id": "V3", "role": "default", "label": "Version 3", "rules": "V3", "halt_fall": 0.273, "overrides": {}, "created": "2026-12-28",
+     "why": "The final rules, unchanged. They were chosen after seeing all the test years"},
+    {"id": "V1", "role": "comparison", "label": "His rules", "rules": "V1", "halt_fall": 0.375, "overrides": {}, "created": "2026-12-28",
+     "why": "Version 1, the rules as he posted them. It shows whether our changes really help"}
+  ]
+}
