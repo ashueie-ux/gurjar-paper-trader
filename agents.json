@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:13:55Z",
+ "updated": "2026-12-29T14:13:58Z",
  "agents": {
   "data": {
    "state": "done",
@@ -32,10 +32,10 @@
    "finished": "2026-12-29T14:13:53Z"
   },
   "risk": {
-   "state": "working",
-   "message": "Checking limits",
+   "state": "done",
+   "message": "0 warnings. The safety switch is off",
    "started": "2026-12-29T14:13:55Z",
-   "finished": null
+   "finished": "2026-12-29T14:13:58Z"
   },
   "planner": {
    "state": "done",
@@ -266,6 +266,12 @@
    "agent": "risk",
    "event": "start",
    "message": "Checking limits"
+  },
+  {
+   "t": "2026-12-29T14:13:58Z",
+   "agent": "risk",
+   "event": "done",
+   "message": "0 warnings. The safety switch is off"
   }
  ]
 }
