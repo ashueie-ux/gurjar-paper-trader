@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:14:30Z",
+ "updated": "2026-12-30T04:22:38Z",
  "agents": {
   "data": {
    "state": "done",
@@ -50,10 +50,10 @@
    "finished": "2026-12-29T14:14:30Z"
   },
   "watch": {
-   "state": "done",
-   "message": "No orders and no holdings to watch",
-   "started": "2026-12-29T09:22:48Z",
-   "finished": "2026-12-29T09:22:50Z"
+   "state": "working",
+   "message": "Reading live prices",
+   "started": "2026-12-30T04:22:38Z",
+   "finished": null
   }
  },
  "log": [
@@ -296,6 +296,12 @@
    "agent": "reporter",
    "event": "done",
    "message": "Dashboard updated. Quiet day, no email"
+  },
+  {
+   "t": "2026-12-30T04:22:38Z",
+   "agent": "watch",
+   "event": "start",
+   "message": "Reading live prices"
   }
  ]
 }
