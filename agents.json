@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:14:52Z",
+ "updated": "2026-12-30T14:14:55Z",
  "agents": {
   "data": {
    "state": "done",
@@ -44,10 +44,10 @@
    "finished": "2026-12-30T14:14:08Z"
   },
   "reporter": {
-   "state": "done",
-   "message": "Dashboard updated. Quiet day, no email",
-   "started": "2026-12-29T14:14:27Z",
-   "finished": "2026-12-29T14:14:30Z"
+   "state": "working",
+   "message": "Updating the dashboard and email",
+   "started": "2026-12-30T14:14:55Z",
+   "finished": null
   },
   "watch": {
    "state": "done",
@@ -434,6 +434,12 @@
    "agent": "news",
    "event": "done",
    "message": "5 checked, 1 flagged"
+  },
+  {
+   "t": "2026-12-30T14:14:55Z",
+   "agent": "reporter",
+   "event": "start",
+   "message": "Updating the dashboard and email"
   }
  ]
 }
