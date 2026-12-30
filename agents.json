@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:14:08Z",
+ "updated": "2026-12-30T14:14:13Z",
  "agents": {
   "data": {
    "state": "done",
@@ -54,6 +54,12 @@
    "message": "No orders and no holdings to watch",
    "started": "2026-12-30T09:22:35Z",
    "finished": "2026-12-30T09:22:44Z"
+  },
+  "news": {
+   "state": "working",
+   "message": "Reading news on 5 planned buys",
+   "started": "2026-12-30T14:14:13Z",
+   "finished": null
   }
  },
  "log": [
@@ -416,6 +422,12 @@
    "agent": "planner",
    "event": "done",
    "message": "For 2026-12-31: Version 3 buys 0 and sells 0; His rules buys 5 and sells 0"
+  },
+  {
+   "t": "2026-12-30T14:14:13Z",
+   "agent": "news",
+   "event": "start",
+   "message": "Reading news on 5 planned buys"
   }
  ]
 }
