@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:13:46Z",
+ "updated": "2026-12-30T14:13:49Z",
  "agents": {
   "data": {
    "state": "done",
@@ -14,10 +14,10 @@
    "finished": "2026-12-30T14:13:36Z"
   },
   "regime": {
-   "state": "working",
-   "message": "Checking the market rule",
+   "state": "done",
+   "message": "Nifty 500 is +2.4% from its 200-day average and 38% of stocks are in uptrends. Hold, no new buys",
    "started": "2026-12-30T14:13:46Z",
-   "finished": null
+   "finished": "2026-12-30T14:13:49Z"
   },
   "signals": {
    "state": "done",
@@ -362,6 +362,12 @@
    "agent": "regime",
    "event": "start",
    "message": "Checking the market rule"
+  },
+  {
+   "t": "2026-12-30T14:13:49Z",
+   "agent": "regime",
+   "event": "done",
+   "message": "Nifty 500 is +2.4% from its 200-day average and 38% of stocks are in uptrends. Hold, no new buys"
   }
  ]
 }
