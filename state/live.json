@@ -1,0 +1,46 @@
+{
+ "time": "2026-12-31 09:53",
+ "prices": {
+  "DIVISLAB": {
+   "open": 13235.0,
+   "low": 13051.0,
+   "ltp": 13118.0,
+   "prev_close": 13290.0,
+   "source": "NSE"
+  },
+  "SANSERA": {
+   "open": 5525.0,
+   "low": 5370.0,
+   "ltp": 5470.8,
+   "prev_close": 5511.5,
+   "source": "NSE"
+  },
+  "SONACOMS": {
+   "open": 1021.0,
+   "low": 1005.0,
+   "ltp": 1014.3,
+   "prev_close": 1034.0,
+   "source": "NSE"
+  },
+  "CRAFTSMAN": {
+   "open": 14190.0,
+   "low": 13760.0,
+   "ltp": 13832.0,
+   "prev_close": 14193.0,
+   "source": "NSE"
+  },
+  "CPPLUS": {
+   "open": 4681.0,
+   "low": 4470.4,
+   "ltp": 4629.2,
+   "prev_close": 4720.5,
+   "source": "NSE"
+  }
+ },
+ "value": {
+  "V3": 1000000,
+  "V1": 1000000
+ },
+ "missing": [],
+ "stops": []
+}
