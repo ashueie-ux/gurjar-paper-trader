@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:02:11Z",
+ "updated": "2026-12-31T09:23:10Z",
  "agents": {
   "data": {
    "state": "done",
@@ -51,9 +51,9 @@
   },
   "watch": {
    "state": "done",
-   "message": "5 of 5 prices, all below yesterday's close, no stops touched",
-   "started": "2026-12-31T07:01:47Z",
-   "finished": "2026-12-31T07:02:11Z"
+   "message": "5 of 5 prices, no stops touched",
+   "started": "2026-12-31T09:22:42Z",
+   "finished": "2026-12-31T09:23:10Z"
   },
   "news": {
    "state": "done",
@@ -470,6 +470,18 @@
    "agent": "watch",
    "event": "done",
    "message": "5 of 5 prices, all below yesterday's close, no stops touched"
+  },
+  {
+   "t": "2026-12-31T09:22:42Z",
+   "agent": "watch",
+   "event": "start",
+   "message": "Reading live prices"
+  },
+  {
+   "t": "2026-12-31T09:23:10Z",
+   "agent": "watch",
+   "event": "done",
+   "message": "5 of 5 prices, no stops touched"
   }
  ]
 }
