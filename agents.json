@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T09:23:10Z",
+ "updated": "2026-12-31T14:11:38Z",
  "agents": {
   "data": {
-   "state": "done",
-   "message": "2,655 stocks priced for 2026-12-30, 868 sessions of history",
-   "started": "2026-12-30T14:11:56Z",
-   "finished": "2026-12-30T14:12:57Z"
+   "state": "working",
+   "message": "Downloading NSE price files",
+   "started": "2026-12-31T14:11:38Z",
+   "finished": null
   },
   "actions": {
    "state": "done",
@@ -482,6 +482,12 @@
    "agent": "watch",
    "event": "done",
    "message": "5 of 5 prices, no stops touched"
+  },
+  {
+   "t": "2026-12-31T14:11:38Z",
+   "agent": "data",
+   "event": "start",
+   "message": "Downloading NSE price files"
   }
  ]
 }
