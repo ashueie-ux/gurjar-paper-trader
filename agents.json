@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:13:26Z",
+ "updated": "2027-01-01T14:13:28Z",
  "agents": {
   "data": {
    "state": "done",
@@ -20,10 +20,10 @@
    "finished": "2027-01-01T14:13:26Z"
   },
   "signals": {
-   "state": "done",
-   "message": "0 breakouts on 2026-12-31, 37 stocks in a tight range just below resistance",
-   "started": "2026-12-31T14:13:35Z",
-   "finished": "2026-12-31T14:13:39Z"
+   "state": "working",
+   "message": "Searching the top 500 stocks",
+   "started": "2027-01-01T14:13:28Z",
+   "finished": null
   },
   "trader": {
    "state": "done",
@@ -650,6 +650,12 @@
    "agent": "regime",
    "event": "done",
    "message": "Nifty 500 is +3.1% from its 200-day average and 47% of stocks are in uptrends. Hold, no new buys"
+  },
+  {
+   "t": "2027-01-01T14:13:28Z",
+   "agent": "signals",
+   "event": "start",
+   "message": "Searching the top 500 stocks"
   }
  ]
 }
