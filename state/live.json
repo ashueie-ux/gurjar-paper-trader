@@ -1,45 +1,45 @@
 {
- "time": "2027-01-01 12:32",
+ "time": "2027-01-01 14:53",
  "prices": {
   "DIVISLAB": {
-   "open": 13000,
-   "low": 12971,
-   "ltp": 13109,
-   "prev_close": 13080,
+   "open": 13000.0,
+   "low": 12971.0,
+   "ltp": 13118.0,
+   "prev_close": 13080.0,
    "source": "NSE"
   },
   "SANSERA": {
-   "open": 5460,
-   "low": 5373,
-   "ltp": 5394.5,
+   "open": 5460.0,
+   "low": 5373.0,
+   "ltp": 5407.5,
    "prev_close": 5486.9,
    "source": "NSE"
   },
   "SONACOMS": {
    "open": 1026.1,
    "low": 1016.3,
-   "ltp": 1035.8,
-   "prev_close": 1034,
+   "ltp": 1024.0,
+   "prev_close": 1034.0,
    "source": "NSE"
   },
   "CRAFTSMAN": {
-   "open": 13952,
-   "low": 13768,
-   "ltp": 14036,
-   "prev_close": 14001,
+   "open": 13952.0,
+   "low": 13768.0,
+   "ltp": 14028.0,
+   "prev_close": 14001.0,
    "source": "NSE"
   },
   "CPPLUS": {
-   "open": 4578,
-   "low": 4419,
-   "ltp": 4441.5,
+   "open": 4578.0,
+   "low": 4419.0,
+   "ltp": 4501.0,
    "prev_close": 4579.5,
    "source": "NSE"
   }
  },
  "value": {
   "V3": 1000000,
-  "V1": 986348.52
+  "V1": 986132.52
  },
  "missing": [],
  "stops": []
