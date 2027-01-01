@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:13:43Z",
+ "updated": "2027-01-01T14:13:46Z",
  "agents": {
   "data": {
    "state": "done",
@@ -38,10 +38,10 @@
    "finished": "2027-01-01T14:13:41Z"
   },
   "planner": {
-   "state": "working",
-   "message": "Writing the next orders",
+   "state": "done",
+   "message": "For 2027-01-04: Version 3 buys 0 and sells 0; His rules buys 1 and sells 0",
    "started": "2027-01-01T14:13:43Z",
-   "finished": null
+   "finished": "2027-01-01T14:13:46Z"
   },
   "reporter": {
    "state": "done",
@@ -692,6 +692,12 @@
    "agent": "planner",
    "event": "start",
    "message": "Writing the next orders"
+  },
+  {
+   "t": "2027-01-01T14:13:46Z",
+   "agent": "planner",
+   "event": "done",
+   "message": "For 2027-01-04: Version 3 buys 0 and sells 0; His rules buys 1 and sells 0"
   }
  ]
 }
