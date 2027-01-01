@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:13:28Z",
+ "updated": "2027-01-01T14:13:32Z",
  "agents": {
   "data": {
    "state": "done",
@@ -20,10 +20,10 @@
    "finished": "2027-01-01T14:13:26Z"
   },
   "signals": {
-   "state": "working",
-   "message": "Searching the top 500 stocks",
+   "state": "done",
+   "message": "1 breakouts on 2027-01-01, 36 stocks in a tight range just below resistance",
    "started": "2027-01-01T14:13:28Z",
-   "finished": null
+   "finished": "2027-01-01T14:13:32Z"
   },
   "trader": {
    "state": "done",
@@ -656,6 +656,12 @@
    "agent": "signals",
    "event": "start",
    "message": "Searching the top 500 stocks"
+  },
+  {
+   "t": "2027-01-01T14:13:32Z",
+   "agent": "signals",
+   "event": "done",
+   "message": "1 breakouts on 2027-01-01, 36 stocks in a tight range just below resistance"
   }
  ]
 }
