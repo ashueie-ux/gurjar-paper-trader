@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:13:32Z",
+ "updated": "2027-01-01T14:13:34Z",
  "agents": {
   "data": {
    "state": "done",
@@ -26,10 +26,10 @@
    "finished": "2027-01-01T14:13:32Z"
   },
   "trader": {
-   "state": "done",
-   "message": "5 buys and 0 sales booked",
-   "started": "2026-12-31T14:13:41Z",
-   "finished": "2026-12-31T14:13:44Z"
+   "state": "working",
+   "message": "Booking fills for 1 session(s)",
+   "started": "2027-01-01T14:13:34Z",
+   "finished": null
   },
   "risk": {
    "state": "done",
@@ -662,6 +662,12 @@
    "agent": "signals",
    "event": "done",
    "message": "1 breakouts on 2027-01-01, 36 stocks in a tight range just below resistance"
+  },
+  {
+   "t": "2027-01-01T14:13:34Z",
+   "agent": "trader",
+   "event": "start",
+   "message": "Booking fills for 1 session(s)"
   }
  ]
 }
