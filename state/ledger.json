@@ -1,5 +1,5 @@
 {
- "last": "2026-12-31",
+ "last": "2027-01-01",
  "books": {
   "V3": {
    "id": "V3",
@@ -35,9 +35,9 @@
    "id": "V1",
    "capital": 1000000,
    "cash": 171964.51929192911,
-   "equity": 991663.719291929,
+   "equity": 983379.8192919291,
    "peak": 1000000,
-   "max_drawdown": 0.008336280708070909,
+   "max_drawdown": 0.01662018070807092,
    "start_after": "2026-12-28",
    "positions": {
     "DIVISLAB": {
@@ -52,7 +52,7 @@
      "stop": 12664.475299774265,
      "target": 14415.754400451466,
      "peak": 13235.0,
-     "last": 13080.0,
+     "last": 13097.0,
      "half": false,
      "reason": 0,
      "exit_signal": null
@@ -69,7 +69,7 @@
      "stop": 5184.545570398258,
      "target": 6247.346359203484,
      "peak": 5525.0,
-     "last": 5486.9,
+     "last": 5403.0,
      "half": false,
      "reason": 0,
      "exit_signal": null
@@ -86,7 +86,7 @@
      "stop": 973.359821554642,
      "target": 1123.9378568907157,
      "peak": 1034.0,
-     "last": 1034.0,
+     "last": 1025.3,
      "half": false,
      "reason": 0,
      "exit_signal": null
@@ -103,7 +103,7 @@
      "stop": 13272.198788311138,
      "target": 16132.02742337772,
      "peak": 14190.0,
-     "last": 14001.0,
+     "last": 13788.0,
      "half": false,
      "reason": 0,
      "exit_signal": null
@@ -120,7 +120,7 @@
      "stop": 4346.304409517,
      "target": 5385.498680965999,
      "peak": 4681.0,
-     "last": 4579.5,
+     "last": 4495.1,
      "half": false,
      "reason": 0,
      "exit_signal": null

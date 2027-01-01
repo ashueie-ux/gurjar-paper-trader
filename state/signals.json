@@ -1,212 +1,221 @@
 {
- "date": "2026-12-31",
- "nifty500": 23642.85,
- "average200": 22903.12,
- "breadth": 0.402,
+ "date": "2027-01-01",
+ "nifty500": 23613.1,
+ "average200": 22910.98,
+ "breadth": 0.4739,
  "state": 1,
- "tight": 39,
- "signals": 0,
- "breakouts": [],
- "watch": [
-  {
-   "symbol": "SONACOMS",
-   "close": 1034.0,
-   "resistance": 1034.0,
-   "gap": 0.0,
-   "volume_ratio": 0.69,
-   "return_3m": 0.2677
-  },
-  {
-   "symbol": "NYKAA",
-   "close": 385.6,
-   "resistance": 387.0,
-   "gap": 0.0036,
-   "volume_ratio": 0.52,
-   "return_3m": 0.1779
-  },
-  {
-   "symbol": "MOTILALOFS",
-   "close": 1352.0,
-   "resistance": 1358.9,
-   "gap": 0.0051,
-   "volume_ratio": 0.76,
-   "return_3m": 0.3572
-  },
+ "tight": 42,
+ "signals": 1,
+ "breakouts": [
   {
    "symbol": "EICHERMOT",
-   "close": 8485.5,
+   "close": 8846.0,
    "resistance": 8530.0,
-   "gap": 0.0052,
-   "volume_ratio": 0.79,
-   "return_3m": 0.182
+   "gap": -0.0357,
+   "volume_ratio": 2.43,
+   "return_3m": 0.2372
+  }
+ ],
+ "watch": [
+  {
+   "symbol": "ENDURANCE",
+   "close": 3151.3,
+   "resistance": 3175.0,
+   "gap": 0.0075,
+   "volume_ratio": 0.5,
+   "return_3m": 0.1863
   },
   {
-   "symbol": "MANKIND",
-   "close": 2846.5,
-   "resistance": 2864.7,
-   "gap": 0.0064,
-   "volume_ratio": 0.71,
-   "return_3m": 0.1185
+   "symbol": "SONACOMS",
+   "close": 1025.3,
+   "resistance": 1034.0,
+   "gap": 0.0085,
+   "volume_ratio": 0.29,
+   "return_3m": 0.2353
   },
   {
    "symbol": "APOLLOHOSP",
-   "close": 9618.0,
+   "close": 9628.5,
    "resistance": 9720.0,
-   "gap": 0.0106,
-   "volume_ratio": 0.43,
-   "return_3m": 0.1108
+   "gap": 0.0095,
+   "volume_ratio": 0.15,
+   "return_3m": 0.1792
   },
   {
-   "symbol": "DIVISLAB",
-   "close": 13080.0,
-   "resistance": 13298.0,
-   "gap": 0.0167,
-   "volume_ratio": 0.86,
-   "return_3m": 0.3869
-  },
-  {
-   "symbol": "360ONE",
-   "close": 1285.0,
-   "resistance": 1313.3,
-   "gap": 0.022,
-   "volume_ratio": 0.62,
-   "return_3m": 0.2485
-  },
-  {
-   "symbol": "PPLPHARMA",
-   "close": 270.42,
-   "resistance": 276.4,
-   "gap": 0.0221,
-   "volume_ratio": 0.48,
-   "return_3m": 0.2934
-  },
-  {
-   "symbol": "URBANCO",
-   "close": 204.36,
-   "resistance": 208.9,
-   "gap": 0.0222,
-   "volume_ratio": 0.54,
-   "return_3m": 0.2483
-  },
-  {
-   "symbol": "SANSERA",
-   "close": 5486.9,
-   "resistance": 5611.0,
-   "gap": 0.0226,
-   "volume_ratio": 1.27,
-   "return_3m": 0.2578
-  },
-  {
-   "symbol": "STARHEALTH",
-   "close": 639.85,
-   "resistance": 656.0,
-   "gap": 0.0252,
-   "volume_ratio": 1.0,
-   "return_3m": 0.1891
-  },
-  {
-   "symbol": "PRIVISCL",
-   "close": 4109.7,
-   "resistance": 4215.6,
-   "gap": 0.0258,
-   "volume_ratio": 0.91,
-   "return_3m": 0.1398
+   "symbol": "MANKIND",
+   "close": 2835.0,
+   "resistance": 2864.7,
+   "gap": 0.0105,
+   "volume_ratio": 0.28,
+   "return_3m": 0.1323
   },
   {
    "symbol": "TRENT",
-   "close": 3378.0,
+   "close": 3423.0,
    "resistance": 3465.0,
-   "gap": 0.0258,
-   "volume_ratio": 0.84,
-   "return_3m": 0.282
-  },
-  {
-   "symbol": "KPRMILL",
-   "close": 1243.4,
-   "resistance": 1277.0,
-   "gap": 0.027,
-   "volume_ratio": 0.6,
-   "return_3m": 0.1497
-  },
-  {
-   "symbol": "COFORGE",
-   "close": 2290.0,
-   "resistance": 2353.0,
-   "gap": 0.0275,
-   "volume_ratio": 0.39,
-   "return_3m": 0.3298
-  },
-  {
-   "symbol": "CRAFTSMAN",
-   "close": 14001.0,
-   "resistance": 14397.0,
-   "gap": 0.0283,
-   "volume_ratio": 0.82,
-   "return_3m": 0.3328
-  },
-  {
-   "symbol": "AUROPHARMA",
-   "close": 1922.6,
-   "resistance": 1978.0,
-   "gap": 0.0288,
-   "volume_ratio": 0.84,
-   "return_3m": 0.1325
-  },
-  {
-   "symbol": "KOTAKBANK",
-   "close": 521.7,
-   "resistance": 537.05,
-   "gap": 0.0294,
-   "volume_ratio": 0.88,
-   "return_3m": 0.285
-  },
-  {
-   "symbol": "SUNPHARMA",
-   "close": 2136.0,
-   "resistance": 2206.2,
-   "gap": 0.0329,
+   "gap": 0.0123,
    "volume_ratio": 1.01,
-   "return_3m": 0.1453
+   "return_3m": 0.3057
   },
   {
-   "symbol": "DLF",
-   "close": 788.15,
-   "resistance": 816.0,
-   "gap": 0.0353,
-   "volume_ratio": 0.33,
-   "return_3m": 0.207
-  },
-  {
-   "symbol": "FLUOROCHEM",
-   "close": 5527.1,
-   "resistance": 5750.0,
-   "gap": 0.0403,
-   "volume_ratio": 1.08,
+   "symbol": "360ONE",
+   "close": 1292.0,
+   "resistance": 1313.3,
+   "gap": 0.0165,
+   "volume_ratio": 0.38,
    "return_3m": 0.2544
   },
   {
-   "symbol": "DYNAMATECH",
-   "close": 14716.0,
-   "resistance": 15380.0,
-   "gap": 0.0451,
-   "volume_ratio": 0.72,
-   "return_3m": 0.1264
+   "symbol": "JYOTICNC",
+   "close": 1208.7,
+   "resistance": 1236.5,
+   "gap": 0.023,
+   "volume_ratio": 0.51,
+   "return_3m": 0.1624
   },
   {
-   "symbol": "GOKEX",
-   "close": 940.1,
-   "resistance": 985.0,
-   "gap": 0.0478,
+   "symbol": "KPRMILL",
+   "close": 1245.9,
+   "resistance": 1277.0,
+   "gap": 0.025,
+   "volume_ratio": 0.42,
+   "return_3m": 0.1292
+  },
+  {
+   "symbol": "THELEELA",
+   "close": 787.5,
+   "resistance": 807.75,
+   "gap": 0.0257,
+   "volume_ratio": 0.18,
+   "return_3m": 0.3724
+  },
+  {
+   "symbol": "TIMETECHNO",
+   "close": 213.11,
+   "resistance": 218.6,
+   "gap": 0.0258,
+   "volume_ratio": 1.54,
+   "return_3m": 0.1686
+  },
+  {
+   "symbol": "QPOWER",
+   "close": 1742.9,
+   "resistance": 1788.0,
+   "gap": 0.0259,
+   "volume_ratio": 0.69,
+   "return_3m": 0.0998
+  },
+  {
+   "symbol": "FLUOROCHEM",
+   "close": 5592.0,
+   "resistance": 5750.0,
+   "gap": 0.0283,
+   "volume_ratio": 0.56,
+   "return_3m": 0.2694
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "close": 2139.0,
+   "resistance": 2206.2,
+   "gap": 0.0314,
+   "volume_ratio": 0.55,
+   "return_3m": 0.1775
+  },
+  {
+   "symbol": "SUDEEPPHRM",
+   "close": 1598.3,
+   "resistance": 1650.1,
+   "gap": 0.0324,
+   "volume_ratio": 0.66,
+   "return_3m": 0.3255
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "close": 1913.2,
+   "resistance": 1978.0,
+   "gap": 0.0339,
+   "volume_ratio": 0.59,
+   "return_3m": 0.1443
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "close": 519.1,
+   "resistance": 537.05,
+   "gap": 0.0346,
+   "volume_ratio": 0.41,
+   "return_3m": 0.2448
+  },
+  {
+   "symbol": "COFORGE",
+   "close": 2271.2,
+   "resistance": 2353.0,
+   "gap": 0.036,
+   "volume_ratio": 0.15,
+   "return_3m": 0.2985
+  },
+  {
+   "symbol": "PRIVISCL",
+   "close": 4063.5,
+   "resistance": 4215.6,
+   "gap": 0.0374,
+   "volume_ratio": 0.33,
+   "return_3m": 0.133
+  },
+  {
+   "symbol": "MEDANTA",
+   "close": 1584.5,
+   "resistance": 1645.4,
+   "gap": 0.0384,
    "volume_ratio": 0.48,
-   "return_3m": 0.3855
+   "return_3m": 0.1608
   },
   {
-   "symbol": "PETRONET",
-   "close": 336.95,
-   "resistance": 353.4,
-   "gap": 0.0488,
-   "volume_ratio": 0.97,
-   "return_3m": 0.1908
+   "symbol": "SANSERA",
+   "close": 5403.0,
+   "resistance": 5611.0,
+   "gap": 0.0385,
+   "volume_ratio": 0.45,
+   "return_3m": 0.1907
+  },
+  {
+   "symbol": "POONAWALLA",
+   "close": 528.05,
+   "resistance": 548.7,
+   "gap": 0.0391,
+   "volume_ratio": 0.44,
+   "return_3m": 0.1897
+  },
+  {
+   "symbol": "NEULANDLAB",
+   "close": 23305.0,
+   "resistance": 24225.0,
+   "gap": 0.0395,
+   "volume_ratio": 0.28,
+   "return_3m": 0.0916
+  },
+  {
+   "symbol": "AXISBANK",
+   "close": 1423.2,
+   "resistance": 1481.0,
+   "gap": 0.0406,
+   "volume_ratio": 0.49,
+   "return_3m": 0.1608
+  },
+  {
+   "symbol": "CRAFTSMAN",
+   "close": 13788.0,
+   "resistance": 14397.0,
+   "gap": 0.0442,
+   "volume_ratio": 0.84,
+   "return_3m": 0.3236
+  },
+  {
+   "symbol": "GLAND",
+   "close": 3378.3,
+   "resistance": 3533.9,
+   "gap": 0.0461,
+   "volume_ratio": 0.48,
+   "return_3m": 0.1652
   }
  ]
 }
