@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:13:41Z",
+ "updated": "2027-01-01T14:13:43Z",
  "agents": {
   "data": {
    "state": "done",
@@ -38,10 +38,10 @@
    "finished": "2027-01-01T14:13:41Z"
   },
   "planner": {
-   "state": "done",
-   "message": "For 2027-01-01: Version 3 buys 0 and sells 0; His rules buys 0 and sells 0",
-   "started": "2026-12-31T14:13:51Z",
-   "finished": "2026-12-31T14:13:53Z"
+   "state": "working",
+   "message": "Writing the next orders",
+   "started": "2027-01-01T14:13:43Z",
+   "finished": null
   },
   "reporter": {
    "state": "done",
@@ -686,6 +686,12 @@
    "agent": "risk",
    "event": "done",
    "message": "1 warnings. The safety switch is off"
+  },
+  {
+   "t": "2027-01-01T14:13:43Z",
+   "agent": "planner",
+   "event": "start",
+   "message": "Writing the next orders"
   }
  ]
 }
