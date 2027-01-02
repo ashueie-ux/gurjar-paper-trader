@@ -1,17 +1,17 @@
 {
- "updated": "2027-01-01T14:14:12Z",
+ "updated": "2027-01-02T06:07:51Z",
  "agents": {
   "data": {
    "state": "done",
    "message": "2,654 stocks priced for 2027-01-01, 870 sessions of history",
-   "started": "2027-01-01T14:11:37Z",
-   "finished": "2027-01-01T14:12:32Z"
+   "started": "2027-01-02T06:03:57Z",
+   "finished": "2027-01-02T06:04:48Z"
   },
   "actions": {
    "state": "done",
    "message": "566 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks",
-   "started": "2027-01-01T14:12:35Z",
-   "finished": "2027-01-01T14:13:12Z"
+   "started": "2027-01-02T06:04:50Z",
+   "finished": "2027-01-02T06:05:15Z"
   },
   "regime": {
    "state": "done",
@@ -60,6 +60,12 @@
    "message": "1 checked, 0 flagged",
    "started": "2027-01-01T14:13:54Z",
    "finished": "2027-01-01T14:14:08Z"
+  },
+  "auditor": {
+   "state": "done",
+   "message": "Ledger is right: 5 trades and 4 sessions rebuilt separately. The replay check misses changed trade prices",
+   "started": "2027-01-02T06:03:53Z",
+   "finished": "2027-01-02T06:07:51Z"
   }
  },
  "log": [
@@ -722,6 +728,42 @@
    "agent": "reporter",
    "event": "done",
    "message": "Dashboard updated, email ready: 1 buys, 0 sales"
+  },
+  {
+   "t": "2027-01-02T06:03:53Z",
+   "agent": "auditor",
+   "event": "start",
+   "message": "Rebuilding the ledger from raw prices"
+  },
+  {
+   "t": "2027-01-02T06:03:57Z",
+   "agent": "data",
+   "event": "start",
+   "message": "Downloading NSE price files"
+  },
+  {
+   "t": "2027-01-02T06:04:48Z",
+   "agent": "data",
+   "event": "done",
+   "message": "2,654 stocks priced for 2027-01-01, 870 sessions of history"
+  },
+  {
+   "t": "2027-01-02T06:04:50Z",
+   "agent": "actions",
+   "event": "start",
+   "message": "Checking splits, bonuses and jumps"
+  },
+  {
+   "t": "2027-01-02T06:05:15Z",
+   "agent": "actions",
+   "event": "done",
+   "message": "566 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks"
+  },
+  {
+   "t": "2027-01-02T06:07:51Z",
+   "agent": "auditor",
+   "event": "done",
+   "message": "Ledger is right: 5 trades and 4 sessions rebuilt separately. The replay check misses changed trade prices"
   }
  ]
 }
