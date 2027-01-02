@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:14:12Z",
+ "updated": "2027-01-02T06:03:53Z",
  "agents": {
   "data": {
    "state": "done",
@@ -60,6 +60,12 @@
    "message": "1 checked, 0 flagged",
    "started": "2027-01-01T14:13:54Z",
    "finished": "2027-01-01T14:14:08Z"
+  },
+  "auditor": {
+   "state": "working",
+   "message": "Rebuilding the ledger from raw prices",
+   "started": "2027-01-02T06:03:53Z",
+   "finished": null
   }
  },
  "log": [
@@ -722,6 +728,12 @@
    "agent": "reporter",
    "event": "done",
    "message": "Dashboard updated, email ready: 1 buys, 0 sales"
+  },
+  {
+   "t": "2027-01-02T06:03:53Z",
+   "agent": "auditor",
+   "event": "start",
+   "message": "Rebuilding the ledger from raw prices"
   }
  ]
 }
